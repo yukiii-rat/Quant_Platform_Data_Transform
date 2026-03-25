@@ -1,0 +1,45 @@
+# 默认忽略的文件
+/shelf/
+/workspace.xml
+# 已忽略包含查询文件的默认文件夹
+/queries/
+# Datasource local storage ignored files
+/dataSources/
+/dataSources.local.xml
+# 基于编辑器的 HTTP 客户端请求
+/httpRequests/
+# --- Python 基础 ---
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+env/
+venv/
+build/
+dist/
+
+# --- 数据与大文件 ---
+# 过滤掉你之前下载的安装包
+*.whl
+*.tar.gz
+*.zip
+# 如果有大数据文件（CSV/Parquet），建议也过滤
+# *.csv
+# *.parquet
+
+# --- PyCharm (JetBrains) 建议忽略 ---
+.idea/
+*.iml
+
+# --- Jupyter Notebook 缓存 ---
+.ipynb_checkpoints
+
+# --- uv 依赖管理 ---
+# uv.lock 建议保留（已在必须上传列表中提及）
+# 但如果只是临时实验项目，也可以忽略
+# .python-version
+
+# --- 操作系统临时文件 ---
+.DS_Store
+Thumbs.db
